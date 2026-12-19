@@ -56,6 +56,7 @@ Yes. Every provider listed below offers a free trial or trial credit. Test laten
 | **糖果IP / TangguoIP** | ¥3/mo | Residential | SOCKS5, HTTP | [Register (code `800659`)](http://www.tangguoip.com/register/800659) |
 | **优众IP / YouzhongIP** | ¥4/mo | Residential + special-rate tiers | SOCKS5, HTTP | [Register (code `8F6A590B1DFB4F4C99D8E775B8AC51DC`)](https://sk5ip.cn/views/login.html#?promotionCode=8F6A590B1DFB4F4C99D8E775B8AC51DC) |
 | **鲸云IP / JingyunIP** | ¥6/mo | Residential covering 200+ cities | SOCKS5, HTTP, L2TP | [Register (code `degj`)](https://console.51tcp.com/auth/register?i=degj) |
+| **FlashIP** | See official site | 195+ countries & regions; static residential, static datacenter, dynamic residential, dynamic mobile; 90M+ real dedicated proxies | SOCKS5, HTTP(S) | [Official site](https://www.flaship.com/?r=market) |
 
 > A live price comparison across all providers is maintained at [socks5ip.com.cn/jiagezhongxin](https://socks5ip.com.cn/jiagezhongxin/).
 
